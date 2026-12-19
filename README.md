@@ -1,17 +1,21 @@
-<h1 align="center">Legacy Cheat · 2.4.2</h1>
+<h1 align="center">🐰 Legacy Cheat &amp; Legacy Pocket</h1>
 
 <p align="center">
-  <a href="https://github.com/Imva1115678/Granny-Legacy-Cheat/releases/download/v2.4.2/LegacyCheat.dll"><img src="download.svg" width="376" alt="Скачать LegacyCheat.dll · версия 2.4.2"></a><br>
-  <a href="https://github.com/Imva1115678/Granny-Legacy-Cheat/releases/download/v2.4.2/LegacyCheat.dll">Прямая загрузка DLL</a> · <a href="https://github.com/Imva1115678/Granny-Legacy-Cheat/releases/tag/v2.4.2">Что нового</a>
+  <a href="https://github.com/Imva1115678/Granny-Legacy-Cheat/releases/download/v2.4.3/LegacyCheat.dll"><img src="download.svg" width="342" alt="Скачать LegacyCheat.dll 2.4.3 для Windows"></a>
+  <a href="https://github.com/Imva1115678/Granny-Legacy-Cheat/releases/download/v2.4.3/Legacy-Pocket-1.0.0.apk"><img src="android.svg" width="342" alt="Скачать Legacy Pocket 1.0.0 для Android"></a>
 </p>
 
 <p align="center">
-  <strong>Подсветка предметов и персонажей для Granny Legacy 1.9.2</strong><br>
-  Windows x64 · Unity IL2CPP · BepInEx 6 · Русский / English
+  <a href="https://github.com/Imva1115678/Granny-Legacy-Cheat/releases/download/v2.4.3/LegacyCheat.dll">Windows · DLL 2.4.3</a> · <a href="https://github.com/Imva1115678/Granny-Legacy-Cheat/releases/download/v2.4.3/Legacy-Pocket-1.0.0.apk">Android · APK 1.0.0</a> · <a href="https://github.com/Imva1115678/Granny-Legacy-Cheat/releases/tag/v2.4.3">Что нового</a>
 </p>
 
+**🖥️ Legacy Cheat для Windows** добавляет меню с подсветкой предметов и персонажей в Granny Legacy 1.9.2. Требуются Windows x64, Unity IL2CPP и BepInEx 6.
+
+**📱 Legacy Pocket для Android** сохраняет копии профилей и открывает установленный GNMP Launcher. Внутриигровая подсветка доступна только на ПК.
+
 <p align="center">
-  <a href="#install">Установка</a> ·
+  <a href="#install">Windows</a> ·
+  <a href="#android">Android</a> ·
   <a href="#routes">Маршруты</a> ·
   <a href="#profiles">Профили</a> ·
   <a href="#faq">Вопросы и ответы</a> ·
@@ -24,17 +28,29 @@
 
 <a name="install"></a>
 
-## 📦 Установка
+## 📦 Установка на Windows
 
 1. Установите [BepInEx 6 для Unity IL2CPP](https://docs.bepinex.dev/master/articles/user_guide/installation/unity_il2cpp.html). Запустите игру один раз, дождитесь главного меню и выйдите. При первом запуске BepInEx создаст папку `interop`.
-2. [Скачайте LegacyCheat.dll](https://github.com/Imva1115678/Granny-Legacy-Cheat/releases/download/v2.4.2/LegacyCheat.dll). На странице релиза выберите именно этот файл. В автоматических архивах **Source code** лежат только описание и кнопка загрузки.
+2. [Скачайте LegacyCheat.dll](https://github.com/Imva1115678/Granny-Legacy-Cheat/releases/download/v2.4.3/LegacyCheat.dll). На странице релиза выберите именно этот файл. В автоматических архивах **Source code** лежат только описание и кнопки загрузки.
 3. Скопируйте `LegacyCheat.dll` в папку `BepInEx/plugins/` внутри игры. При обновлении замените предыдущую DLL. Изображение зайца уже встроено.
 4. Запустите игру и нажмите <kbd>Insert</kbd>. Для русского интерфейса откройте **Settings → Language · EN**, затем нажмите **Сохранить**.
 
 > [!TIP]
 > Для первого запуска попробуйте **Предметы → Машина**. Выключите **Инструменты для доступа**, чтобы оставить семь основных предметов. Снова нажмите <kbd>Insert</kbd>, чтобы вернуться в игру.
 
-## 🎮 Управление
+<a name="android"></a>
+
+## 📱 Legacy Pocket на Android 8.0 и новее
+
+1. [Скачайте и установите Legacy Pocket](https://github.com/Imva1115678/Granny-Legacy-Cheat/releases/download/v2.4.3/Legacy-Pocket-1.0.0.apk). Для запуска GNMP потребуется уже установленный GNMP Launcher.
+2. В разделе **Папка для копий** нажмите **Выбрать**. Создайте папку `LegacyPocket` в «Документах» и подтвердите выбор. Приложение запомнит папку.
+3. В неё скопируются профили **Дверь**, **Машина**, **Бункер** и **Подвал**. Чтобы добавить свой профиль, выберите JSON или вставьте код `LC1-…` с компьютера.
+4. Нажмите **Открыть GNMP**. Перед запуском приложение сверит копии. Если разные профили называются одинаково, у второго файла появится суффикс `_2`.
+
+> [!NOTE]
+> Игра на телефоне не применяет настройки из папки. Для использования профиля перенесите JSON на ПК и откройте **Настройки → Импорт из файла** в Legacy Cheat. Проверки работы с профилями выполнены на ПК. Запуск APK на телефоне пока не проверен.
+
+## 🎮 Управление на ПК
 
 | Задача | Как это сделать |
 | --- | --- |
@@ -111,6 +127,13 @@
 <a name="faq"></a>
 
 ## 💬 Вопросы и ответы
+
+<details>
+<summary><strong>Можно ли включить ESP, Chams или Fullbright на телефоне?</strong></summary>
+
+В версии Legacy Pocket 1.0.0 доступны перенос профилей и запуск GNMP Launcher. Эффекты работают в плагине для Windows. Копировать DLL на телефон не нужно.
+
+</details>
 
 <details>
 <summary><strong>Почему меню не открывается по Insert?</strong></summary>
