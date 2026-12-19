@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="376" height="72" viewBox="0 0 376 72" role="img" aria-labelledby="title">
-  <title id="title">Скачать LegacyCheat.dll 2.4.2</title>
+  <title id="title">Скачать LegacyCheat.dll 2.4.3</title>
   <defs>
     <linearGradient id="mint" x1="0" x2="1" y1="0" y2="1">
       <stop stop-color="#96ffce"/><stop offset="1" stop-color="#54dcb0"/>
@@ -18,9 +18,9 @@
   </g>
   <g fill="#0e2824" font-family="Segoe UI,DejaVu Sans,sans-serif">
     <text x="77" y="33" font-weight="700" font-size="20">Скачать DLL</text>
-    <text x="78" y="53" font-size="13">LegacyCheat.dll</text>
+    <text x="78" y="53" font-size="13">Windows x64</text>
     <rect x="235" y="21" width="75" height="30" rx="15" fill="#123d36"/>
-    <text x="272.5" y="41" fill="#c1ffe4" text-anchor="middle" font-weight="700" font-size="14">v2.4.2</text>
+    <text x="272.5" y="41" fill="#c1ffe4" text-anchor="middle" font-weight="700" font-size="14">v2.4.3</text>
   </g>
   <path d="M342 22V42M334 34L342 42L350 34M330 45V49H354V45" fill="none" stroke="#0f3029" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
